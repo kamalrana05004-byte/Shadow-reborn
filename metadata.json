@@ -1,0 +1,6 @@
+{
+  "name": "Shadow Reborn: Apocalypse",
+  "description": "3D open-world post-apocalyptic survival shooter featuring third-person and first-person combat, five explorable regions, drivable vehicles, crafting, survival mechanics, and real-time cooperative multiplayer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
